@@ -1,0 +1,22 @@
+# Source code — not needed by consumers, only dist/ is published
+src/
+
+# Build tooling
+tsup.config.ts
+tsconfig.json
+
+# Development
+node_modules/
+*.tgz
+
+# Git
+.git/
+.gitignore
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
