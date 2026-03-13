@@ -1,17 +1,62 @@
 {
-  "name": "npm_screen_time",
-  "version": "1.0.0",
-  "main": "index.js",
+  "name": "screen-time-track",
+  "version": "2.0.0",
+  "description": "Library to measure the screen time of a user on each page. Works with vanilla JS, React, and any framework.",
+  "author": "TatanLion",
+  "license": "MIT",
+  "homepage": "https://github.com/TatanLion/screen-time-tracker#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TatanLion/screen-time-tracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TatanLion/screen-time-tracker/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
     "time",
     "screen",
     "user",
-    "measure"
+    "measure",
+    "tracking",
+    "react",
+    "hook",
+    "indexeddb"
   ],
-  "author": "TatanLion",
-  "license": "MIT",
-  "description": "Library to measure the screen time of a user"
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
 }
